@@ -3,13 +3,15 @@
 
 ***
 
-### 20 01 16 Meeting
+### 20-01-16 Meeting
 #### CSC 2-50  
 **Attending:**  
 * Cody Flatla
 * Brandon Cheung
 * Ivan Barreto Luna
-* Xiao
+* Liwen (Mike)
+* Ji (Jerry)
+* Xiaohui Ma
 
 **Agenda:**  
 * Introductions  
