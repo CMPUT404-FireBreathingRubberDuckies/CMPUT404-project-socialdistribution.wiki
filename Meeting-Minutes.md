@@ -7,10 +7,10 @@
 * 
 
 **Agenda:**  
-*Introductions  
-*Meeting time  
-*Python version
-*Django or Flask
+* Introductions  
+* Meeting time  
+* Python version
+* Django or Flask
 
  
 
