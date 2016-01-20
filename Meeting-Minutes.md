@@ -1,8 +1,8 @@
 ## Table of Contents
-[[20-01-16|20-01-16 meeting]]
+[20-01-16][1]
 
 
-### 20-01-16 Meeting  
+### 20-01-16 Meeting [1] ###  
 #### CSC 2-50  
 **Attending:**  
 * Cody Flatla
