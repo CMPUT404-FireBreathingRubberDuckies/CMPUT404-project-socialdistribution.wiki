@@ -7,7 +7,9 @@
 #### CSC 2-50  
 **Attending:**  
 * Cody Flatla
-* 
+* Brandon Cheung
+* Ivan Barreto Luna
+* Xiao
 
 **Agenda:**  
 * Introductions  
@@ -15,7 +17,13 @@
 * Python version
 * Django or Flask
 
- 
+Weekly meeting time: Friday 3pm  
+Python: 2.7  
+Django: 1.9.1
+Database: PostgreSQL 9.1
+
+
+
 
 
 
