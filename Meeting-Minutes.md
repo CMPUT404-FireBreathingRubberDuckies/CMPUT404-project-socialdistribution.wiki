@@ -50,6 +50,7 @@ UI Design
 * To be uploaded by Mike
 
 Todo Items
+* Start
 
 Next Meeting Time
 * Friday's work
