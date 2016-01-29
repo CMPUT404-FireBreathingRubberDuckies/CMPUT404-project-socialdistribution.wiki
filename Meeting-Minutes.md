@@ -1,7 +1,33 @@
 ## Table of Contents
+[29-01-16](#29-01-16-meeting)  
 [20-01-16](#20-01-16-meeting)
 
 ***
+
+### 29-01-16 Meeting
+#### CSC 1st Floor
+**Attending:**
+* Cody Flatla
+* Brandon Cheung
+* Ivan Barreto Luna
+* Mike Chen
+* Jerry Cheng
+* Xiaohui Ma
+
+**Agenda:**
+* Last Meeting
+* Project Requirements
+* Todo Items
+* Next Meeting Time
+
+Last Meeting  
+
+Project Requirements  
+
+Todo Items  
+
+Next Meeting Time  
+
 
 ### 20-01-16 Meeting
 #### CSC 2-50  
@@ -9,8 +35,8 @@
 * Cody Flatla
 * Brandon Cheung
 * Ivan Barreto Luna
-* Liwen (Mike)
-* Ji (Jerry)
+* Liwen (Mike) Chen
+* Ji (Jerry) Cheng
 * Xiaohui Ma
 
 **Agenda:**  
