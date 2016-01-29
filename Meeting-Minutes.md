@@ -18,6 +18,7 @@
 * Last Meeting
 * Project Timeline
 * Project Requirements
+* Domain Name?
 * UI Design
 * Todo Items
 * Next Meeting Time
