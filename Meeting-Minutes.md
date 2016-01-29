@@ -18,19 +18,41 @@
 * Last Meeting
 * Project Timeline
 * Project Requirements
-* Domain Name?
+* Project Work Breakdown
+* Domain Name
 * UI Design
 * Todo Items
 * Next Meeting Time
 
-Last Meeting  
+Project Timeline  
+* Project Part 1: Friday, 11 March 2016, 11:45 PM  
+* Project Part 2: Monday, 21 March 2016, 6:05 PM
+* Project Part 3: Monday, 4 April 2016, 11:45 PM
 
-Project Requirements  
+Project Work Breakdown  
+1. UI
+* Jerry
+* Mike
+2. Service endpoints
+* Ivan
+* Cody
+3. Database
+* Brandon
+* Xiaohui
 
-Todo Items  
+Project Requirements
+* Went through and designed UI based on requirements
 
-Next Meeting Time  
+Domain Name
+* Huroku domain was posted in Slack by Ivan
 
+UI Design
+* To be uploaded by Mike
+
+Todo Items
+
+Next Meeting Time
+* Friday's work
 
 ### 20-01-16 Meeting
 #### CSC 2-50  
