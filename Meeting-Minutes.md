@@ -16,7 +16,9 @@
 
 **Agenda:**
 * Last Meeting
+* Project Timeline
 * Project Requirements
+* UI Design
 * Todo Items
 * Next Meeting Time
 
