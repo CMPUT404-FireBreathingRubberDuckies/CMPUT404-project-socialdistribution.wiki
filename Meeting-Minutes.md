@@ -29,16 +29,17 @@ Project Timeline
 * Project Part 2: Monday, 21 March 2016, 6:05 PM
 * Project Part 3: Monday, 4 April 2016, 11:45 PM
 
-Project Work Breakdown  
+Project Work Breakdown
+
 1. UI
-* Jerry
-* Mike
+  * Jerry
+  * Mike
 2. Service endpoints
-* Ivan
-* Cody
+  * Ivan
+  * Cody
 3. Database
-* Brandon
-* Xiaohui
+  * Brandon
+  * Xiaohui
 
 Project Requirements
 * Went through and designed UI based on requirements
