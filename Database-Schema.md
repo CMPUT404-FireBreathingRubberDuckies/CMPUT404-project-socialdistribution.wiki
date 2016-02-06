@@ -12,9 +12,10 @@
 | **pid**       |
 | *uid*         |
 | content       |
-| content_type  |
+| markdown      |
 | image         |
 | visibility    |
+| user_can_view |
 ---
 | Friends       |
 |---------------|
