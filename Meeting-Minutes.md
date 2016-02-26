@@ -1,8 +1,35 @@
 ## Table of Contents
+[26-02-16](#26-02-16-meeting)  
 [29-01-16](#29-01-16-meeting)  
-[20-01-16](#20-01-16-meeting)
+[20-01-16](#20-01-16-meeting)  
+[Template](#template)  
 
 ***
+### 26-02-16 Meeting
+#### CSC 2-18
+**Attending:**  
+* Cody Flatla
+* Brandon Cheung
+* Ivan Barreto Luna
+* Liwen (Mike) Chen
+* Ji (Jerry) Cheng
+* Xiaohui Ma
+
+**Agenda:**
+* Last Meeting
+* Project Status
+* Working Time
+* Todo Items
+
+**Project Status**  
+
+**Working Time**  
+
+**Todo Items**  
+
+
+***
+
 
 ### 29-01-16 Meeting
 #### CSC 1st Floor
@@ -56,6 +83,8 @@ Todo Items
 Next Meeting Time
 * Friday's work
 
+***
+
 ### 20-01-16 Meeting
 #### CSC 2-50  
 **Attending:**  
@@ -78,10 +107,17 @@ Django: 1.9.1
 Database: PostgreSQL 9.1
 
 
+### Template
+#### CSC 2-18  
+**Attending:**  
+* Cody Flatla
+* Brandon Cheung
+* Ivan Barreto Luna
+* Liwen (Mike) Chen
+* Ji (Jerry) Cheng
+* Xiaohui Ma
 
-
-
-
-
-
-
+**Agenda:**
+* Last Meeting
+* 
+* Todo Items
