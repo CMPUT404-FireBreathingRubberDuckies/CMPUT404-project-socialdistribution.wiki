@@ -9,7 +9,7 @@
 - [ ] As an author, posts I make can be in simple plain text
 - [ ] As an author, posts I make can be in markdown (commonMark is good)
 - [ ] As an author, I want a consistent identity per server
-- [ ] As an author, other authors cannot modify my data
+- [x] As an author, other authors cannot modify my data
 - [ ] As an author, I want to comment on posts that I can access
 - [ ] As an author, my server will know about my friends
 - [ ] As an author, When I befriend someone it follows them, only when
