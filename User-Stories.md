@@ -30,7 +30,7 @@
      my profile
 - [ ] As an author, I want to be able to use my web-browser to manage/author
      my posts
-- [ ] As a server admin, I want to be able add, modify, and remove
+- [x] As a server admin, I want to be able add, modify, and remove
      authors.
 - [ ] As a server admin, I want to be able allow users to sign up but
      require my OK to finally be on my server
