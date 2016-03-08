@@ -1,4 +1,3 @@
-# User Stories
    
    - As an author I want to make posts.
    - As an author, posts I create can link to images.
