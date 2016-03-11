@@ -8,19 +8,19 @@
 - [ ] As an author, posts I create can be public
 - [ ] As an author, posts I make can be in simple plain text
 - [ ] As an author, posts I make can be in markdown (commonMark is good)
-- [ ] As an author, I want a consistent identity per server
+- [x] As an author, I want a consistent identity per server
 - [x] As an author, other authors cannot modify my data
 - [ ] As an author, I want to comment on posts that I can access
 - [ ] As an author, my server will know about my friends
 - [ ] As an author, When I befriend someone it follows them, only when
      the other authors befriends me do I count as a real friend.
-- [ ] As an author, I want to know if I have friend requests.
-- [ ] As an author I should be able to browse the public posts of everyone
+- [x] As an author, I want to know if I have friend requests.
+- [x] As an author I should be able to browse the public posts of everyone
 - [ ] As an author I should be able to browse the posts of others depending on my status
 - [ ] As an author, I want to pull in my github activity to my "stream"
 - [ ] As an author, I want to post posts to my "stream"
 - [ ] As an author, I want to delete my own posts.
-- [ ] As an author, I want to befriend local authors
+- [x] As an author, I want to befriend local authors
 - [ ] As an author, I want to befriend remote authors
 - [ ] As an author, I want to feel safe about sharing images and
      posts with my friends -- images should not publicly accessible
