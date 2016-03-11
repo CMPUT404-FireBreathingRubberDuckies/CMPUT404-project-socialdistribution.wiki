@@ -4,7 +4,27 @@ These are the API endpoints:
 
 `GET /api/author`
 
+**Endpoint**
+
 `GET /api/author/<author-id>`
+
+**Sample Request:**
+
+`GET /api/author/44f22aa8-20f2-483d-92a1-8ff3d176fe8e`
+
+**Sample Response:**
+
+```json
+{
+    "id": "44f22aa8-20f2-483d-92a1-8ff3d176fe8e",
+    "host": "http://socialp2p.herokuapp.com/",
+    "displayname": "john",
+    "url": "http://socialp2p.herokuapp.com/api/author/44f22aa8-20f2-483d-92a1-8ff3d176fe8e",
+    "friends": []
+}
+```
+
+
 
 `PUT /api/author/<author-id>`
 
