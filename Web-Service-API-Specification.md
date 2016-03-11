@@ -6,4 +6,12 @@ These are the API endpoints:
 
 `GET /api/author/<author-id>`
 
+`PUT /api/author/<author-id>`
+
+`DELETE /api/author/<author-id>`
+
+`GET /api/friendrequest`
+
 `POST /api/friendrequest`
+
+`GET /api/posts`
