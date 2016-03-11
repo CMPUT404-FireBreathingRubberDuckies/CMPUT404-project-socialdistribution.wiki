@@ -46,7 +46,7 @@
      with HTTP Basic Auth
 - [ ] As a server admin, I can disable the node to node interfaces for
      connections that are not authenticated!
-- [ ] As a server admin, images can be hosted on my server.
+- [x] As a server admin, images can be hosted on my server.
 - [ ] As a server admin, I want to host multiple authors on my server
 - [ ] As a server admin, I want to share or not share posts with users
      on other servers.
