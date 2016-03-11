@@ -1,3 +1,5 @@
+**A nice version of this documentation can be found at: https://rawgit.com/CMPUT404-FireBreathingRubberDuckies/CMPUT404-project-socialdistribution/master/api_documentation/socialp2papi.html**
+
 Our web application is at http://socialp2p.herokuapp.com/ and the api at http://socialp2p.herokuapp.com/api/
 
 These are the API endpoints:
