@@ -13,6 +13,8 @@ Stories implemented for Part 1
 - [x] As an author I should be able to browse the public posts of everyone
 - [x] As an author, I want to post posts to my "stream"
 - [x] As an author, I want to befriend local authors
+- [x] As an author, When I befriend someone it follows them, only when
+     the other authors befriends me do I count as a real friend.
 - [x] As a server admin, I want to be able add, modify, and remove
      authors.
 - [x] As a server admin, images can be hosted on my server.
@@ -26,8 +28,6 @@ Not implemented yet:
 - [ ] As an author, posts I make can be in markdown (commonMark is good)
 - [ ] As an author, I want to comment on posts that I can access
 - [ ] As an author, my server will know about my friends
-- [ ] As an author, When I befriend someone it follows them, only when
-     the other authors befriends me do I count as a real friend.
 - [ ] As an author I should be able to browse the posts of others depending on my status
 - [ ] As an author, I want to pull in my github activity to my "stream"
 - [ ] As an author, I want to delete my own posts.
