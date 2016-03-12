@@ -18,7 +18,7 @@
 - [x] As an author I should be able to browse the public posts of everyone
 - [ ] As an author I should be able to browse the posts of others depending on my status
 - [ ] As an author, I want to pull in my github activity to my "stream"
-- [ ] As an author, I want to post posts to my "stream"
+- [x] As an author, I want to post posts to my "stream"
 - [ ] As an author, I want to delete my own posts.
 - [x] As an author, I want to befriend local authors
 - [ ] As an author, I want to befriend remote authors
