@@ -19,6 +19,7 @@ Stories implemented for Part 1
      authors.
 - [x] As a server admin, images can be hosted on my server.
 - [x] As a server admin, I want a restful interface for most operations
+- [x] As an author, my server will know about my friends
 
 
 Not implemented yet:
@@ -27,7 +28,6 @@ Not implemented yet:
 - [ ] As an author, posts I create be private to only friends on my host
 - [ ] As an author, posts I make can be in markdown (commonMark is good)
 - [ ] As an author, I want to comment on posts that I can access
-- [ ] As an author, my server will know about my friends
 - [ ] As an author I should be able to browse the posts of others depending on my status
 - [ ] As an author, I want to pull in my github activity to my "stream"
 - [ ] As an author, I want to delete my own posts.
