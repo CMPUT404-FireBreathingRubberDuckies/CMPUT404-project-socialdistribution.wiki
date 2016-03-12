@@ -15,11 +15,11 @@ Stories implemented for Part 1
 - [x] As an author, I want to befriend local authors
 - [x] As an author, When I befriend someone it follows them, only when
      the other authors befriends me do I count as a real friend.
+- [x] As an author, my server will know about my friends
 - [x] As a server admin, I want to be able add, modify, and remove
      authors.
 - [x] As a server admin, images can be hosted on my server.
 - [x] As a server admin, I want a restful interface for most operations
-- [x] As an author, my server will know about my friends
 
 
 Not implemented yet:
