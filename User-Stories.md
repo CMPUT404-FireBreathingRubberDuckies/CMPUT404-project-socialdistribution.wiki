@@ -1,12 +1,12 @@
 - [x] As an author I want to make posts.
-- [ ] As an author, posts I create can link to images.
-- [ ] As an author, posts I create be private to me
+- [x] As an author, posts I create can link to images.
+- [x] As an author, posts I create be private to me
 - [ ] As an author, posts I create be private to another author
-- [ ] As an author, posts I create be private to my friends
-- [ ] As an author, posts I create be private to friends of friends
+- [x] As an author, posts I create be private to my friends
+- [x] As an author, posts I create be private to friends of friends
 - [ ] As an author, posts I create be private to only friends on my host
-- [ ] As an author, posts I create can be public
-- [ ] As an author, posts I make can be in simple plain text
+- [x] As an author, posts I create can be public
+- [x] As an author, posts I make can be in simple plain text
 - [ ] As an author, posts I make can be in markdown (commonMark is good)
 - [x] As an author, I want a consistent identity per server
 - [x] As an author, other authors cannot modify my data
