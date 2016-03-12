@@ -1,26 +1,35 @@
+Stories implemented for Part 1
+
 - [x] As an author I want to make posts.
 - [x] As an author, posts I create can link to images.
 - [x] As an author, posts I create be private to me
-- [ ] As an author, posts I create be private to another author
 - [x] As an author, posts I create be private to my friends
 - [x] As an author, posts I create be private to friends of friends
-- [ ] As an author, posts I create be private to only friends on my host
 - [x] As an author, posts I create can be public
 - [x] As an author, posts I make can be in simple plain text
-- [ ] As an author, posts I make can be in markdown (commonMark is good)
 - [x] As an author, I want a consistent identity per server
 - [x] As an author, other authors cannot modify my data
+- [x] As an author, I want to know if I have friend requests.
+- [x] As an author I should be able to browse the public posts of everyone
+- [x] As an author, I want to post posts to my "stream"
+- [x] As an author, I want to befriend local authors
+- [x] As a server admin, I want to be able add, modify, and remove
+     authors.
+- [x] As a server admin, images can be hosted on my server.
+
+
+Not implemented yet:
+
+- [ ] As an author, posts I create be private to another author
+- [ ] As an author, posts I create be private to only friends on my host
+- [ ] As an author, posts I make can be in markdown (commonMark is good)
 - [ ] As an author, I want to comment on posts that I can access
 - [ ] As an author, my server will know about my friends
 - [ ] As an author, When I befriend someone it follows them, only when
      the other authors befriends me do I count as a real friend.
-- [x] As an author, I want to know if I have friend requests.
-- [x] As an author I should be able to browse the public posts of everyone
 - [ ] As an author I should be able to browse the posts of others depending on my status
 - [ ] As an author, I want to pull in my github activity to my "stream"
-- [x] As an author, I want to post posts to my "stream"
 - [ ] As an author, I want to delete my own posts.
-- [x] As an author, I want to befriend local authors
 - [ ] As an author, I want to befriend remote authors
 - [ ] As an author, I want to feel safe about sharing images and
      posts with my friends -- images should not publicly accessible
@@ -30,8 +39,6 @@
      my profile
 - [ ] As an author, I want to be able to use my web-browser to manage/author
      my posts
-- [x] As a server admin, I want to be able add, modify, and remove
-     authors.
 - [ ] As a server admin, I want to be able allow users to sign up but
      require my OK to finally be on my server
 - [ ] As a server admin, I don't want to do heavy setup to get the
@@ -46,7 +53,6 @@
      with HTTP Basic Auth
 - [ ] As a server admin, I can disable the node to node interfaces for
      connections that are not authenticated!
-- [x] As a server admin, images can be hosted on my server.
 - [ ] As a server admin, I want to host multiple authors on my server
 - [ ] As a server admin, I want to share or not share posts with users
      on other servers.
