@@ -24,8 +24,8 @@ Stories implemented for Part 1
 
 Not implemented yet:
 
-- [ ] As an author, posts I create be private to another author
-- [ ] As an author, posts I create be private to only friends on my host
+- [x] As an author, posts I create be private to another author
+- [x] As an author, posts I create be private to only friends on my host
 - [ ] As an author, posts I make can be in markdown (commonMark is good)
 - [ ] As an author, I want to comment on posts that I can access
 - [ ] As an author I should be able to browse the posts of others depending on my status
