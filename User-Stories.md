@@ -22,12 +22,28 @@ Stories implemented for Part 1
 - [x] As a server admin, I want a restful interface for most operations
 
 
-Not implemented yet:
+Stories implemented for Part 2:
 
 - [x] As an author, posts I create be private to another author
 - [x] As an author, posts I create be private to only friends on my host
 - [x] As an author, posts I make can be in markdown (commonMark is good)
 - [x] As an author, I want to comment on posts that I can access
+- [x] As a server admin, I want to be able to add nodes to share with
+- [x] As a server admin, I want to be able to remove nodes and stop
+     sharing with them.
+- [x] As a server admin, I can limit nodes connecting to me via
+     authentication.
+- [x] As a server admin, node to node connections can be authenticated
+     with HTTP Basic Auth
+- [x] As a server admin, I can disable the node to node interfaces for
+     connections that are not authenticated!
+- [x] As an author, I want to be able to use my web-browser to manage
+     my profile
+- [x] As an author, I want to be able to use my web-browser to manage/author
+     my posts
+
+Not implemented yet:
+
 - [ ] As an author I should be able to browse the posts of others depending on my status
 - [ ] As an author, I want to pull in my github activity to my "stream"
 - [ ] As an author, I want to delete my own posts.
@@ -36,23 +52,12 @@ Not implemented yet:
      posts with my friends -- images should not publicly accessible
      without authentication.
 - [ ] As an author, I want un-befriend local and remote authors
-- [ ] As an author, I want to be able to use my web-browser to manage
-     my profile
-- [ ] As an author, I want to be able to use my web-browser to manage/author
-     my posts
+
 - [ ] As a server admin, I want to be able allow users to sign up but
      require my OK to finally be on my server
 - [ ] As a server admin, I don't want to do heavy setup to get the
      posts of my author's friends.
-- [ ] As a server admin, I want to be able to add nodes to share with
-- [ ] As a server admin, I want to be able to remove nodes and stop
-     sharing with them.
-- [ ] As a server admin, I can limit nodes connecting to me via
-     authentication.
-- [ ] As a server admin, node to node connections can be authenticated
-     with HTTP Basic Auth
-- [ ] As a server admin, I can disable the node to node interfaces for
-     connections that are not authenticated!
+
 - [ ] As a server admin, I want to host multiple authors on my server
 - [ ] As a server admin, I want to share or not share posts with users
      on other servers.
