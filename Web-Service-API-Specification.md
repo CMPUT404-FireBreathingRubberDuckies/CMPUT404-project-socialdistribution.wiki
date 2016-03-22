@@ -4,6 +4,7 @@ Our web application is at http://socialp2p.herokuapp.com/ and the api at http://
 
 These are the API endpoints:
 
+# Authors
 **Endpoint**
 
 `/api/author`
@@ -79,6 +80,8 @@ These are the API endpoints:
     "friends": []
 }
 ```
+
+# Posts
 
 **Endpoint**
 
