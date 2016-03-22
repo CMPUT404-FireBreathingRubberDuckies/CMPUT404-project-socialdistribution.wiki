@@ -1,5 +1,3 @@
-**A nice version of this documentation can be found at: https://rawgit.com/CMPUT404-FireBreathingRubberDuckies/CMPUT404-project-socialdistribution/master/api_documentation/socialp2papi.html**
-
 Our web application is at http://socialp2p.herokuapp.com/ and the api at http://socialp2p.herokuapp.com/api/
 
 These are the API endpoints:
@@ -197,7 +195,7 @@ These are the API endpoints:
 
 **Sample Request:**
 
-`GET /api/friends/eafe91ca-822d-4aa8-9371-242009ebc9eb/
+`GET /api/friends/eafe91ca-822d-4aa8-9371-242009ebc9eb/`
 
 **Sample Response:**
 ```json
