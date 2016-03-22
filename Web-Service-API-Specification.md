@@ -189,6 +189,27 @@ These are the API endpoints:
 
 `DELETE /api/author/<author-id>`
 
+# Friends
+
+**Endpoint**
+
+`/api/friends/<author-id>`
+
+**Sample Request:**
+
+`GET /api/friends/eafe91ca-822d-4aa8-9371-242009ebc9eb/
+
+**Sample Response:**
+```json
+{
+    "query": "friends",
+    "uuid": "eafe91ca-822d-4aa8-9371-242009ebc9eb",
+    "authors": [
+        "02976601-e55f-47c7-85fd-c14ae9f29383"
+    ]
+}
+```
+
 `GET /api/friendrequest`
 
 `POST /api/friendrequest`
