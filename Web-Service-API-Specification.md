@@ -91,34 +91,47 @@ These are the API endpoints:
 **Sample Response**
 
 ```json
-[
-    {
-        "id": "7f0996d2-def2-424e-94f7-9b1c323d39cb",
-        "author": {
-            "id": "a727114f-6873-4e10-85a0-5ced9d88b1b7",
-            "host": "http://socialp2p.herokuapp.com/",
-            "displayname": "ivan",
-            "url": "http://socialp2p.herokuapp.com/api/author/a727114f-6873-4e10-85a0-5ced9d88b1b7"
+{
+    "count": 2,
+    "query": "posts",
+    "size": 50,
+    "posts": [
+        {
+            "id": "dec377fb-088b-45b3-848b-59dc83b34bea",
+            "author": {
+                "id": "b160f931-8283-4968-b755-23aaf52d0aff",
+                "host": "http://socialp2p.herokuapp.com/",
+                "displayname": "xiaohui",
+                "url": "http://socialp2p.herokuapp.com/api/author/b160f931-8283-4968-b755-23aaf52d0aff"
+            },
+            "published": "2016-03-11T05:26:42.729902Z",
+            "content_type": "text/plain",
+            "content": "I love SFO!",
+            "title": "",
+            "visibility": "PUBLIC",
+            "comments": [],
+            "count": 0
         },
-        "published": "2016-03-11T06:24:51.481828Z",
-        "content_type": "text/plain",
-        "title": "First!",
-        "content": "My first post, woohoo!"
-    },
-    {
-        "id": "94136a58-cb72-41c0-93e6-30c6ec578052",
-        "author": {
-            "id": "a169ea75-0746-47fe-b52f-e424c94da2cc",
-            "host": "http://socialp2p.herokuapp.com/",
-            "displayname": "john",
-            "url": "http://socialp2p.herokuapp.com/api/author/a169ea75-0746-47fe-b52f-e424c94da2cc"
-        },
-        "published": "2016-03-11T06:24:10.117472Z",
-        "content_type": "text/plain",
-        "title": "Newbie",
-        "content": "I'm new here!"
-    }
-]
+        {
+            "id": "2cc236d4-a9b2-4ca2-836e-1d165285d368",
+            "author": {
+                "id": "b160f931-8283-4968-b755-23aaf52d0aff",
+                "host": "http://socialp2p.herokuapp.com/",
+                "displayname": "xiaohui",
+                "url": "http://socialp2p.herokuapp.com/api/author/b160f931-8283-4968-b755-23aaf52d0aff"
+            },
+            "published": "2016-03-11T05:28:50.472601Z",
+            "content_type": "text/plain",
+            "content": "LOL",
+            "title": "",
+            "visibility": "PUBLIC",
+            "comments": [],
+            "count": 0
+        }
+    ],
+    "next": null,
+    "previous": null
+}
 ```
 
 **Endpoint**
@@ -132,19 +145,39 @@ These are the API endpoints:
 **Sample Response:**
 
 ```json
-
 {
-    "id": "7f0996d2-def2-424e-94f7-9b1c323d39cb",
-    "author": {
-        "id": "a727114f-6873-4e10-85a0-5ced9d88b1b7",
-        "host": "http://socialp2p.herokuapp.com/",
-        "displayname": "ivan",
-        "url": "http://socialp2p.herokuapp.com/api/author/a727114f-6873-4e10-85a0-5ced9d88b1b7"
-    },
-    "published": "2016-03-11T06:24:51.481828Z",
-    "content_type": "text/plain",
-    "title": "First!",
-    "content": "My first post, woohoo!"
+    "posts": [
+        {
+            "id": "29ead42b-280b-4274-a2d2-71fad44a867b",
+            "author": {
+                "id": "8d31ad52-640b-47d5-b109-43a432dc3c53",
+                "host": "http://socialp2p.herokuapp.com/",
+                "displayname": "ivan",
+                "url": "http://socialp2p.herokuapp.com/api/author/8d31ad52-640b-47d5-b109-43a432dc3c53"
+            },
+            "published": "2016-03-16T23:08:37.802475Z",
+            "content_type": "text/plain",
+            "content": "This is a new post!",
+            "title": "",
+            "visibility": "PUBLIC",
+            "comments": [
+                {
+                    "id": "d38fc481-510a-4140-be5f-510a008d9336",
+                    "comment": "Hi Ivan",
+                    "published": "2016-03-21 00:11:40.229267+00:00",
+                    "author": {
+                        "id": "b160f931-8283-4968-b755-23aaf52d0aff",
+                        "host": "http://socialp2p.herokuapp.com/",
+                        "displayname": "xiaohui",
+                        "url": "http://socialp2p.herokuapp.com/api/author/b160f931-8283-4968-b755-23aaf52d0aff"
+                    }
+                }
+            ],
+            "count": 1
+        }
+    ],
+    "count": 1,
+    "query": "posts"
 }
 ```
 
