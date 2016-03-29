@@ -41,6 +41,8 @@ Stories implemented for Part 2:
      my profile
 - [x] As an author, I want to be able to use my web-browser to manage/author
      my posts
+
+Stories implemented for Part 3:
 - [x] As an author, I want to pull in my github activity to my "stream"
 - [x] As an author, I want to delete my own posts.
 - [x] As a server admin, I want to be able allow users to sign up but
