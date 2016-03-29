@@ -41,20 +41,19 @@ Stories implemented for Part 2:
      my profile
 - [x] As an author, I want to be able to use my web-browser to manage/author
      my posts
+- [x] As an author, I want to pull in my github activity to my "stream"
+- [x] As an author, I want to delete my own posts.
+- [x] As a server admin, I want to be able allow users to sign up but
+     require my OK to finally be on my server
 
 Not implemented yet:
 
 - [ ] As an author I should be able to browse the posts of others depending on my status
-- [ ] As an author, I want to pull in my github activity to my "stream"
-- [ ] As an author, I want to delete my own posts.
 - [ ] As an author, I want to befriend remote authors
 - [ ] As an author, I want to feel safe about sharing images and
      posts with my friends -- images should not publicly accessible
      without authentication.
 - [ ] As an author, I want un-befriend local and remote authors
-
-- [ ] As a server admin, I want to be able allow users to sign up but
-     require my OK to finally be on my server
 - [ ] As a server admin, I don't want to do heavy setup to get the
      posts of my author's friends.
 
