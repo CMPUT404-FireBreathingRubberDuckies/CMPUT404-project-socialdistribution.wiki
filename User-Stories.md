@@ -51,6 +51,7 @@ Stories implemented for Part 3:
      posts of my author's friends.
 
 - [x] As a server admin, I want to host multiple authors on my server
+
 Not implemented yet:
 
 - [ ] As an author I should be able to browse the posts of others depending on my status
