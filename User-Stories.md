@@ -45,22 +45,22 @@ Stories implemented for Part 2:
 Stories implemented for Part 3:
 - [x] As an author, I want to pull in my github activity to my "stream"
 - [x] As an author, I want to delete my own posts.
+- [x] As an author I should be able to browse the posts of others depending on my status
+- [x] As an author, I want to befriend remote authors
+- [x] As an author, I want to feel safe about sharing images and
+     posts with my friends -- images should not publicly accessible
+     without authentication.
+- [ ] As an author, I want un-befriend local and remote authors
 - [x] As a server admin, I want to be able allow users to sign up but
      require my OK to finally be on my server
 - [x] As a server admin, I don't want to do heavy setup to get the
      posts of my author's friends.
 
 - [x] As a server admin, I want to host multiple authors on my server
+- [x] As a server admin, I want to share or not share posts with users
+     on other servers.
 
 Not implemented yet:
 
-- [ ] As an author I should be able to browse the posts of others depending on my status
-- [ ] As an author, I want to befriend remote authors
-- [ ] As an author, I want to feel safe about sharing images and
-     posts with my friends -- images should not publicly accessible
-     without authentication.
-- [ ] As an author, I want un-befriend local and remote authors
-- [ ] As a server admin, I want to share or not share posts with users
-     on other servers.
 - [ ] As a server admin, I want to share or not share images with users
      on other servers.
