@@ -50,7 +50,7 @@ Stories implemented for Part 3:
 - [x] As an author, I want to feel safe about sharing images and
      posts with my friends -- images should not publicly accessible
      without authentication.
-- [ ] As an author, I want un-befriend local and remote authors
+- [x] As an author, I want un-befriend local and remote authors
 - [x] As a server admin, I want to be able allow users to sign up but
      require my OK to finally be on my server
 - [x] As a server admin, I don't want to do heavy setup to get the
