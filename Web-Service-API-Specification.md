@@ -208,6 +208,27 @@ These are the API endpoints:
 }
 ```
 
-`GET /api/friendrequest`
+**Endpoint**
 
-`POST /api/friendrequest`
+`/api/friendrequest`
+
+**Sample Request:**
+
+```
+POST /api/friendrequest
+
+{
+    "query":"friendrequest",
+    "author": {
+	"id":"eafe91ca-822d-4aa8-9371-242009ebc9eb",
+	"host":"http://socialp2p.herokuapp.com/",
+	"displayName":"b160f931-8283-4968-b755-23aaf52d0aff",
+        "url":"http://socialp2p.herokuapp.com/api/author/b160f931-8283-4968-b755-23aaf52d0aff"
+    },
+    "friend": {
+	"id":"8d31ad52-640b-47d5-b109-43a432dc3c53",
+	"host":"http://socialp2p.herokuapp.com/",
+	"displayName":"ivan",
+	"url":"http://socialp2p.herokuapp.com/api/author/8d31ad52-640b-47d5-b109-43a432dc3c53"
+}
+```
