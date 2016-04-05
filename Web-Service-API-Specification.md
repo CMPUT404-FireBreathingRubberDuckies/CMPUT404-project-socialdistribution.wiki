@@ -182,10 +182,38 @@ These are the API endpoints:
 }
 ```
 
+**Endpoint**
 
-`PUT /api/author/<author-id>`
+`/api/posts/<post-id>/comments`
 
-`DELETE /api/author/<author-id>`
+**Sample Request:**
+
+`GET /api/posts/18270ead-bada-46bd-9965-ebd211215d69/comments/`
+
+**Sample Response:**
+
+```json
+{
+    "count": 1,
+    "next": null,
+    "comments": [
+        {
+            "id": "cbff8a1d-6c96-441d-b8da-536d69e917c2",
+            "comment": "Very nice post!",
+            "published": "2016-04-05 05:33:56.912017+00:00",
+            "author": {
+                "id": "ece60213-2b53-4537-85da-789f97485f80",
+                "host": "http://socialp2p.herokuapp.com/",
+                "displayname": "alex",
+                "url": "http://socialp2p.herokuapp.com/api/author/ece60213-2b53-4537-85da-789f97485f80"
+            }
+        }
+    ],
+    "query": "comments",
+    "size": 50,
+    "previous": null
+}
+```
 
 # Friends
 
@@ -220,15 +248,15 @@ POST /api/friendrequest
 {
     "query":"friendrequest",
     "author": {
-	"id":"eafe91ca-822d-4aa8-9371-242009ebc9eb",
-	"host":"http://socialp2p.herokuapp.com/",
-	"displayName":"b160f931-8283-4968-b755-23aaf52d0aff",
+        "id":"eafe91ca-822d-4aa8-9371-242009ebc9eb",
+        "host":"http://socialp2p.herokuapp.com/",
+        "displayName":"b160f931-8283-4968-b755-23aaf52d0aff",
         "url":"http://socialp2p.herokuapp.com/api/author/b160f931-8283-4968-b755-23aaf52d0aff"
     },
     "friend": {
-	"id":"8d31ad52-640b-47d5-b109-43a432dc3c53",
-	"host":"http://socialp2p.herokuapp.com/",
-	"displayName":"ivan",
-	"url":"http://socialp2p.herokuapp.com/api/author/8d31ad52-640b-47d5-b109-43a432dc3c53"
+        "id":"8d31ad52-640b-47d5-b109-43a432dc3c53",
+        "host":"http://socialp2p.herokuapp.com/",
+        "displayName":"ivan",
+        "url":"http://socialp2p.herokuapp.com/api/author/8d31ad52-640b-47d5-b109-43a432dc3c53"
 }
 ```
